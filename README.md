@@ -1,7 +1,7 @@
 # Medical Center Management System
 
-Program Design final project. Python 3, Tkinter and SQLite, standard library only. All data is fictitious,
-reminders are mocked (`data/outbox.log`) and no real payments happen.
+Program Design final project. Python 3, Tkinter and SQLite, standard library only. All data and reminders are simply mockup,
+ (`data/outbox.log`) and no real payments happen.
 
 ## Run
 
@@ -37,7 +37,7 @@ tests/               42 tests (rules + headless GUI smoke test), docs/diagrams/ 
 
 The models contain the business rules (permissions, validation, locking, audit); the GUI only calls them.
 
-## Where the SRS requirements are
+## SRS requirements and locations
 
 | SRS | Where |
 |---|---|
