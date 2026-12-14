@@ -1,0 +1,2 @@
+# Only to regenerate docs/diagrams (also needs the Graphviz 'dot' program)
+matplotlib

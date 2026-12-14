@@ -1,0 +1,1 @@
+# No packages needed: Python 3.9+ with Tkinter (Debian/Ubuntu: sudo apt install python3-tk).

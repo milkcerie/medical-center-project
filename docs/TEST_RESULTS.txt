@@ -1,0 +1,47 @@
+test_every_role_can_open_patient_windows (test_gui_smoke.GuiSmoke.test_every_role_can_open_patient_windows) ... ok
+test_lock_conflict_message_in_the_gui (test_gui_smoke.GuiSmoke.test_lock_conflict_message_in_the_gui) ... ok
+test_specialist_workflow_and_finance_screens (test_gui_smoke.GuiSmoke.test_specialist_workflow_and_finance_screens) ... ok
+test_tabs_depend_on_role (test_gui_smoke.GuiSmoke.test_tabs_depend_on_role) ... ok
+test_login (test_rules.Accounts.test_login) ... ok
+test_passwords_are_hashed_and_disabled_accounts_cannot_log_in (test_rules.Accounts.test_passwords_are_hashed_and_disabled_accounts_cannot_log_in) ... ok
+test_roles (test_rules.Accounts.test_roles) ... ok
+test_specialists_only_see_their_own_cases (test_rules.Accounts.test_specialists_only_see_their_own_cases) ... ok
+test_user_is_abstract (test_rules.Accounts.test_user_is_abstract) ... ok
+test_conflicts_are_refused_per_specialist (test_rules.Appointments.test_conflicts_are_refused_per_specialist) ... ok
+test_reminders_are_sent_once_and_recorded (test_rules.Appointments.test_reminders_are_sent_once_and_recorded) ... ok
+test_reschedule_cancel_and_status_rules (test_rules.Appointments.test_reschedule_cancel_and_status_rules) ... ok
+test_specialists_see_only_their_appointments (test_rules.Appointments.test_specialists_see_only_their_appointments) ... ok
+test_attachments (test_rules.Clinical.test_attachments) ... ok
+test_completing_a_case (test_rules.Clinical.test_completing_a_case) ... ok
+test_each_specialty_has_its_own_form (test_rules.Clinical.test_each_specialty_has_its_own_form) ... ok
+test_form_validation (test_rules.Clinical.test_form_validation) ... ok
+test_new_specialty_needs_no_code (test_rules.Clinical.test_new_specialty_needs_no_code) ... ok
+test_plan_changes_need_new_approval (test_rules.Clinical.test_plan_changes_need_new_approval) ... ok
+test_release_and_timeout (test_rules.Locking.test_release_and_timeout) ... ok
+test_second_user_is_refused_and_told_who_holds_the_lock (test_rules.Locking.test_second_user_is_refused_and_told_who_holds_the_lock) ... ok
+test_the_database_itself_allows_only_one_lock_row (test_rules.Locking.test_the_database_itself_allows_only_one_lock_row) ... ok
+test_timeout_is_configurable_and_admin_can_force_release (test_rules.Locking.test_timeout_is_configurable_and_admin_can_force_release) ... ok
+test_writes_need_the_lock (test_rules.Locking.test_writes_need_the_lock) ... ok
+test_audit_log_is_append_only (test_rules.Money.test_audit_log_is_append_only) ... ok
+test_audit_needs_costs_and_a_reason_to_reject (test_rules.Money.test_audit_needs_costs_and_a_reason_to_reject) ... ok
+test_budget_warnings (test_rules.Money.test_budget_warnings) ... ok
+test_costs_are_locked_after_the_audit_and_only_the_owner_records_them (test_rules.Money.test_costs_are_locked_after_the_audit_and_only_the_owner_records_them) ... ok
+test_estimates_and_actuals_are_kept_apart (test_rules.Money.test_estimates_and_actuals_are_kept_apart) ... ok
+test_financial_changes_are_audited (test_rules.Money.test_financial_changes_are_audited) ... ok
+test_invoice_and_payment_limits (test_rules.Money.test_invoice_and_payment_limits) ... ok
+test_srs_example_figures (test_rules.Money.test_srs_example_figures) ... ok
+test_clinicians_can_only_change_the_medical_notes (test_rules.Patients.test_clinicians_can_only_change_the_medical_notes) ... ok
+test_unique_ids_and_duplicates (test_rules.Patients.test_unique_ids_and_duplicates) ... ok
+test_update_is_audited_with_old_and_new_value (test_rules.Patients.test_update_is_audited_with_old_and_new_value) ... ok
+test_validation (test_rules.Patients.test_validation) ... ok
+test_backup_and_restore (test_rules.ReportsAndBackup.test_backup_and_restore) ... ok
+test_reports (test_rules.ReportsAndBackup.test_reports) ... ok
+test_only_completed_and_audited_cases_are_eligible (test_rules.SpecialistPay.test_only_completed_and_audited_cases_are_eligible) ... ok
+test_rules (test_rules.SpecialistPay.test_rules) ... ok
+test_srs_example_payments (test_rules.SpecialistPay.test_srs_example_payments) ... ok
+test_status_flow_and_changes_after_approval (test_rules.SpecialistPay.test_status_flow_and_changes_after_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.742s
+
+OK
