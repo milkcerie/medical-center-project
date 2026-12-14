@@ -1,6 +1,5 @@
 # Medical Center Management System
-
-Program Design final project. Python 3, Tkinter and SQLite, standard library only. All data and reminders are simply mockup,
+ Python 3, Tkinter and SQLite, standard library. All data and reminders are simply mockup,
  (`data/outbox.log`) and no real payments happen.
 
 ## Run
